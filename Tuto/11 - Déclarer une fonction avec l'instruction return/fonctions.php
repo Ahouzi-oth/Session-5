@@ -1,5 +1,5 @@
 <?php
-function get_derniers_articles(){
+function get_derniers_articles() {
     return [
         [
             'id' => 1,
