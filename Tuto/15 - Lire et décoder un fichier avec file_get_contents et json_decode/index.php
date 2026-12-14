@@ -6,7 +6,7 @@ function get_data()
 {
   $file = __DIR__ . "/data/livres.json";
   if (!file_exists($file)) {
-    return 'file does not exist';
+    return 'pas de fichier';
   }
 
   $content = file_get_contents($file);
