@@ -1,0 +1,97 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f6fc;
+    padding: 20px;
+}
+
+.bibliotheque {
+    max-width: 750px;
+    margin: auto;
+    background-color: white;
+    padding: 28px;
+    border-radius: 18px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid #e5e7ef;
+}
+
+.logo {
+    font-size: 55px;
+}
+
+h1 {
+    color: #172c55;
+    font-size: 32px;
+}
+
+.header p {
+    color: #68748c;
+    margin-top: 6px;
+}
+
+.livres {
+    margin-top: 20px;
+}
+
+.livre {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 13px 17px;
+    border: 1px solid #e8eaf1;
+    border-radius: 17px;
+    margin-bottom: 12px;
+}
+
+.info {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.icone {
+    background-color: #e9f0ff;
+    padding: 10px;
+    border-radius: 12px;
+    font-size: 25px;
+}
+
+.details h3 {
+    color: #17243f;
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.details p {
+    color: #68748c;
+    font-size: 15px;
+}
+
+.statut {
+    padding: 10px 15px;
+    border-radius: 25px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.disponible {
+    background-color: #d9f7eb;
+    color: #087c58;
+}
+
+.emprunte {
+    background-color: #ffeadc;
+    color: #d87930;
+}

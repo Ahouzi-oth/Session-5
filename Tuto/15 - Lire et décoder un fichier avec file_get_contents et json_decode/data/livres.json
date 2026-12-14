@@ -1,0 +1,57 @@
+[{
+        "id": 1,
+        "titre": "Le Petit Prince",
+        "auteur": "Antoine de Saint-Exupery",
+        "categorie": "Roman",
+        "annee": 1943,
+        "disponible": true
+    },
+    {
+        "id": 2,
+        "titre": "L'Étranger",
+        "auteur": "Albert Camus",
+        "categorie": "Philosophie",
+        "annee": 1942,
+        "disponible": false
+    },
+    {
+        "id": 3,
+        "titre": "L'Alchimiste",
+        "auteur": "Paulo Coelho",
+        "categorie": "Aventure",
+        "annee": 1988,
+        "disponible": true
+    },
+    {
+        "id": 4,
+        "titre": "Harry Potter à l'école des sorciers",
+        "auteur": "J.K. Rowling",
+        "categorie": "Fantastique",
+        "annee": 1997,
+        "disponible": false
+    },
+    {
+        "id": 5,
+        "titre": "L'Anomalie",
+        "auteur": "Hervé Le Tellier",
+        "categorie": "Roman",
+        "annee": 2020,
+        "disponible": true
+    },
+    {
+        "id": 6,
+        "titre": "Le Monde sans fin",
+        "auteur": "Christophe Blain",
+        "categorie": "Science",
+        "annee": 2021,
+        "disponible": false
+    },
+    {
+        "id": 7,
+        "titre": "La Découverte de l'univers",
+        "auteur": "Christophe Galfard",
+        "categorie": "Science",
+        "annee": 2022,
+        "disponible": true
+    }
+]
